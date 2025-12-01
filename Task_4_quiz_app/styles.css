@@ -1,0 +1,167 @@
+body {
+  background-color: rgb(192, 213, 232);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 450px;
+  width: 60%;
+  padding: 20px;
+  background-color: azure;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgb(135, 141, 141);
+}
+.review {
+  background-color: azure;
+  border-radius: 20px;
+}
+.questions-display {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 300px;
+  width: 100%;
+}
+.backto-question {
+  background-color: rgb(141, 182, 182);
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+
+  color: white;
+  margin-top: 50px;
+  box-shadow: 0 4px 2px rgb(66, 86, 86);
+  margin-bottom: 30px;
+  margin-left: 30px;
+}
+.backto-question:hover {
+  background-color: black;
+  cursor: pointer;
+}
+#question {
+  color: rgb(253, 4, 207);
+  font-weight: bold;
+  word-wrap: break-word;
+}
+.cursor {
+  font-weight: bold;
+}
+.cursor:hover {
+  cursor: pointer;
+}
+.review-item h2 {
+  color: rgb(84, 7, 22);
+}
+.review-btn {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 2px rgb(66, 86, 86);
+  padding: 10px;
+  color: white;
+}
+.low-score {
+  background-color: #cb4f4fff;
+}
+
+.medium-score {
+  background-color: orange;
+}
+
+.high-score {
+  background-color: #3ff93fff;
+}
+
+.review-btn:hover {
+  background-color: rgb(180, 33, 116);
+  cursor: pointer;
+}
+.review-item {
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+}
+#options {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: orange;
+  margin-left: 20px;
+  min-height: 120px;
+}
+
+input:checked {
+  accent-color: green;
+}
+.radio-btn {
+  transform: scale(1.8);
+  cursor: pointer;
+  margin: 10px;
+}
+
+.btns {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+#next-btn {
+  background-color: rgb(188, 57, 164);
+}
+#back-btn {
+  background-color: rgb(96, 105, 91);
+}
+#back-btn,
+#next-btn {
+  padding: 8px;
+  width: 100px;
+  margin-top: 20px;
+  border: none;
+  color: white;
+  border-radius: 7px;
+  box-shadow: 0 4px 2px rgb(23, 24, 24);
+}
+#next-btn:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  background-color: rgb(253, 4, 207);
+}
+#back-btn:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  background-color: rgb(192, 186, 191);
+}
+
+.score {
+  display: none;
+  font-weight: bold;
+  background-color: rgb(3, 206, 237);
+  font-size: 2rem;
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+  transition: all 0.5s ease;
+}
+
+.show {
+  display: block;
+  animation: fadeScale 0.8s forwards;
+}
+
+@keyframes fadeScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
