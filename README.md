@@ -98,19 +98,10 @@ HTML, CSS, JavaScript
 
 ---
 
-## Submission & Professional Sharing
-
-- Created a professional video showcasing all completed tasks.
-- Hosted the video on **LinkedIn** to provide proof of work and engage with the community.
-- Tagged **Saiket Systems** and used hashtags like:  
-  `#SaiKetSystemsJourney`, `#SaiKetExperience`, `#FutureWithSaiKet`, `#saiketsystems`, `#saiket`, `#saiketsys`
-
----
-
 ## Contact
 
 **Support Email:** support@saiket.in  
-**LinkedIn / Instagram:** @saiketsystems  
+**LinkedIn / Instagram:** @saiket systems  
 **Website:** [www.saiket.in](https://www.saiket.in)  
 **Instagram Handle:** @saiket_systems
 
